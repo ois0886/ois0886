@@ -1,11 +1,9 @@
 # 👋 오인성 (InSeong Oh)
 
-I am an Android/Kotlin developer who focuses on user experience and maintainability. Rather than simply implementing screens, I aim to solve customer problems through stable and well-structured product flows.
-
-I strive to write readable and maintainable code, contribute to team growth through code reviews and AI-assisted development workflows, and continuously improve reliability through testing.
-
-I document my learning and problem-solving process on my blog, and I use past shortcomings as standards for future projects. When communicating, I value evidence-based opinions over intuition and seek better solutions through collaboration.
-
+- 사용자 경험과 유지보수성을 고민하며, 구현을 넘어 고객 문제를 안정적인 제품 흐름으로 풀어내는 개발자를 지향합니다.
+- 팀의 성장에 기여하기 위해 코드 리뷰와 AI 기반 개발 흐름 개선을 적극적으로 활용하고, 테스트 가능한 구조와 읽기 쉬운 코드를 작성하려 노력합니다.
+- 학습한 내용과 문제 해결 과정을 블로그에 기록하며, 부족했던 부분을 재현 가능한 지식으로 정리해 다음 업무의 기준으로 발전시키고 있습니다.
+- 의견을 제시할 때는 감이 아닌 근거를 바탕으로 소통하며, 더 나은 방향을 함께 찾는 협업을 지향합니다.
 ---
 
 **Contact**  
