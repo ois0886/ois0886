@@ -1,11 +1,65 @@
-# 👋 오인성 (InSeong Oh)
+# Oh InSeong(오인성)
 
-- 사용자 경험과 유지보수성을 고민하며, 구현을 넘어 고객 문제를 안정적인 제품 흐름으로 풀어내는 개발자를 지향합니다.
-- 팀의 성장에 기여하기 위해 코드 리뷰와 AI 기반 개발 흐름 개선을 적극적으로 활용하고, 테스트 가능한 구조와 읽기 쉬운 코드를 작성하려 노력합니다.
-- 학습한 내용과 문제 해결 과정을 블로그에 기록하며, 부족했던 부분을 재현 가능한 지식으로 정리해 다음 업무의 기준으로 발전시키고 있습니다.
-- 의견을 제시할 때는 감이 아닌 근거를 바탕으로 소통하며, 더 나은 방향을 함께 찾는 협업을 지향합니다.
----
+**Software Engineer**
 
-**Contact**  
-ohinsung64@gmail.com   
-[GitHub](https://github.com/ois0886) | [Blog](https://superohinsung.tistory.com/) | [Web](https://ois0886.github.io/AboutMe/)
+- **Email.** [superohinsung@naver.com](mailto:superohinsung@naver.com)
+- **GitHub.** [github.com/ois0886](https://github.com/ois0886)
+- **LinkedIn.** [www.linkedin.com/in/인성-오](https://www.linkedin.com/in/%EC%9D%B8%EC%84%B1-%EC%98%A4)
+- **Portfolio.** [ois0886.github.io/AboutMe/](https://ois0886.github.io/AboutMe/)
+- **Blog.** [superohinsung.tistory.com](https://superohinsung.tistory.com)
+
+## Career
+
+총 경력 10개월
+
+### (주)차트연구소
+
+**2026.02.09 ~ 2026.12.30**
+
+Android Developer | 모바일개발부서 | 연구원/정규직 | 서울시 강서구
+
+**주요업무 : MTS Android UI 개발 및 고객사 유지보수 지원**
+
+- LS증권 차트 라이브러리의 키패드 결과 전달과 숫자 파싱을 보완해 연속 편집값 누락과 소수점/음수 저장 오류 해결, 이동평균선 체크 상태와 Signal 설정 및 분석도구 속성 반영 보완
+- 기존 차트 엔진을 활용한 EasyChart 화면과 지표 설정 개발, ViewModel과 LiveData로 탭 간 편집 상태를 공유하고 저장, 초기화와 재진입 시 차트와 설정 화면의 값이 일치하도록 처리
+- MarketMap의 깊이, 카테고리와 테두리 속성 설정 화면 개발, 깊이 전환 시 편집값을 보존하고 로딩 이벤트와 사용자 변경을 구분해 저장 및 초기화 시 엔진 속성 반영
+- React, Vite, SCSS로 회사와 제품 소개, 공지사항, 문의 화면을 갖춘 자사 반응형 홈페이지 개발, Sanity 기반 공지 조회와 검색 및 Google Apps Script를 통한 첨부파일 문의 접수 연동
+
+## Skills
+
+- **Android** — Kotlin, Jetpack Compose, Canvas API, Coroutines, Flow, Room, Paging 3, MVVM/MVI, 멀티 모듈, JUnit, Maven Central 라이브러리 및 Play Store 앱 배포
+- **Backend** — Java, Spring Boot, REST API 설계, MyBatis, MySQL, 트랜잭션 처리
+- **Frontend** — React, TypeScript, Vue 3, Vite, SCSS, 반응형 웹, 외부 API 연동
+- **AI Agent** — Codex, Claude Code / 구현, 리팩터링, 테스트, 문서화, 에이전트 병렬 작업, PR과 CI 결과 확인 자동화
+- **Communication** — Android 팀 리드, Jira와 GitHub로 이슈 공유, 코드 리뷰, API 사용 문서 작성, Android 멘토링
+
+## Education
+
+- **삼성 청년 AI SW 아카데미 13기 Mobile Track** (2025.01 ~ 2025.12)
+  - 삼성전자 주관 1년 과정 소프트웨어 개발자 양성 교육 프로그램
+- **한성대학교 컴퓨터공학과 졸업** (2018.03 ~ 2024.02)
+  - 모바일소프트웨어 트랙 / 빅데이터 트랙, GPA 3.18 / 4.5
+
+## Awards
+
+- **SSAFY 자율 프로젝트 우수상** | 삼성전자 | 2025-23-050154 | 2025.11
+- **SSAFY 공통 프로젝트 우수상** | 삼성전자 | 2025-23-050065 | 2025.08
+
+## Certificates
+
+- **한국사능력검정시험 2급** | 국사편찬위원회 | 2026.12
+- **Claude Code in Action** | Anthropic | po6dwyvk5zs7 | 2026.04
+- **SQLD** | 한국데이터산업진흥원 | SQLD-060003832 | 2026.03
+- **정보처리기사** | 한국산업인력공단 | 24203011265G | 2024.12
+- **ADsP** | 한국데이터산업진흥원 | ADsP-043007180 | 2024.11
+
+## Activity
+
+- 한성대학교 LBT 지식 나눔 프로젝트 — "알고리즘을 공부하는 방법" 발표 (2023.07)
+- 한성대학교 새싹 SW교육 캠프 조교 (2023.01 ~ 2023.02)
+- 한성대학교 전공 소모임 안드로이드 멘토 (2022.09 ~ 2023.09)
+- 한성대학교 교내 전공동아리 DC&M (2022.06 ~ 2023.12)
+  - 알고리즘 스터디 주최 및 활동 (2023.06 ~ 2023.12)
+  - (주)PickNumber 산학 협력 프로젝트 참여 — 전국 업체 예약 및 위치 서비스 앱 개발 (2023.01 ~ 2023.06)
+- 한성대학교 교내 전공 소모임 POCS (2022.06 ~ 2023.12)
+- 한성대학교 교내 PIG 사진동아리 부회장 활동 (2019.03 ~ 2019.12)
