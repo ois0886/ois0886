@@ -30,7 +30,7 @@ Android Developer | 모바일개발부서 | 연구원/정규직 | 서울시 강�
 - **Backend** — Java, Spring Boot, REST API 설계, MyBatis, MySQL, 트랜잭션 처리
 - **Frontend** — React, TypeScript, Vue 3, Vite, SCSS, 반응형 웹, 외부 API 연동
 - **AI Agent** — Codex, Claude Code / 구현, 리팩터링, 테스트, 문서화, 에이전트 병렬 작업, PR과 CI 결과 확인 자동화
-- **Communication** — Android 팀 리드, Jira와 GitHub로 이슈 공유, 코드 리뷰, API 사용 문서 작성, Android 멘토링
+- **Communication** — Jira와 GitHub로 이슈 공유, 코드 리뷰, API 사용 문서 작성
 
 ## Education
 
